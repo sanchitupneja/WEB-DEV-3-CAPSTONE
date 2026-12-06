@@ -2,6 +2,8 @@
 
 **Connecting Talent with Opportunity**
 
+**Live demo:** https://web-dev-3-capstone-jade.vercel.app/
+
 A premium, fully responsive job & internship portal frontend built for the CareerBridge MERN capstone. It covers the complete public, authentication, student, recruiter, and administrator experiences with realistic demo data, dashboard analytics, and end-to-end UI flows.
 
 > **Important:** This is a **frontend-only** deliverable. There is no Express server, MongoDB connection, real authentication, or server business logic in this repository. Every account, job, application, metric, and moderation action is powered by clearly separated mock data in `src/mocks/`. See [Backend integration checklist](#backend-integration-checklist) for how to connect a real API.

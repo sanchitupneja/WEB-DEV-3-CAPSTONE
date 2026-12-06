@@ -2,6 +2,8 @@
 
 **Connecting Talent with Opportunity**
 
+**Live demo:** https://web-dev-3-capstone-jade.vercel.app/
+
 A premium, fully responsive React frontend for a modern job & internship portal. It delivers complete public, authentication, student, recruiter, and administrator experiences with realistic demo data, dashboard analytics, and polished UI flows.
 
 > This repository contains the **frontend only**. There is no Express API, MongoDB database, or real authentication. Every record is clearly-labelled mock data. See the full guide in [`client/README.md`](client/README.md).
