@@ -1,0 +1,158 @@
+// Notification data is intentionally role-specific. Replace these arrays with
+// GET /api/notifications when the backend notification service is available.
+export const studentNotifications = [
+  {
+    id: 'sn-1',
+    type: 'shortlist',
+    title: 'You were shortlisted by Luminar',
+    message:
+      'Your Frontend Developer application moved to the shortlisted stage. The team will contact you about a design exercise.',
+    time: '2 hours ago',
+    read: false,
+    link: '/student/applications',
+  },
+  {
+    id: 'sn-2',
+    type: 'interview',
+    title: 'Interview invitation from NovaLabs',
+    message:
+      'Your Full Stack Developer interview is scheduled for 10 Dec at 11:00 AM IST. Review the role details before you join.',
+    time: 'Yesterday',
+    read: false,
+    link: '/student/applications',
+  },
+  {
+    id: 'sn-3',
+    type: 'deadline',
+    title: 'Application deadline approaching',
+    message: 'The Customer Success Intern role at OrbitPay closes in 3 days.',
+    time: 'Yesterday',
+    read: false,
+    link: '/student/jobs/job-24',
+  },
+  {
+    id: 'sn-4',
+    type: 'profile',
+    title: 'Complete your profile to improve visibility',
+    message:
+      'Add your latest project and portfolio link. Profiles with complete project details are easier for recruiters to evaluate.',
+    time: '2 days ago',
+    read: true,
+    link: '/student/profile',
+  },
+  {
+    id: 'sn-5',
+    type: 'application',
+    title: 'Application submitted',
+    message: 'Your application for UX Research Intern at PixelForge was recorded in this demo.',
+    time: '4 days ago',
+    read: true,
+    link: '/student/applications',
+  },
+  {
+    id: 'sn-6',
+    type: 'system',
+    title: 'Welcome to the CareerBridge preview',
+    message:
+      'This is a frontend demonstration. Notifications and application updates will become live once the backend is connected.',
+    time: '1 week ago',
+    read: true,
+    link: '/student/dashboard',
+  },
+]
+
+export const recruiterNotifications = [
+  {
+    id: 'rn-1',
+    type: 'application',
+    title: 'New application from Zoya Khan',
+    message: 'Zoya applied for the Product Design Intern role.',
+    time: '35 min ago',
+    read: false,
+    link: '/recruiter/applicants',
+  },
+  {
+    id: 'rn-2',
+    type: 'interview',
+    title: 'Kabir Mehta confirmed an interview',
+    message: 'The Full Stack Developer interview is confirmed for 10 Dec at 11:00 AM.',
+    time: '2 hours ago',
+    read: false,
+    link: '/recruiter/interviews',
+  },
+  {
+    id: 'rn-3',
+    type: 'candidate',
+    title: 'Ananya Rao viewed the role details',
+    message: 'Your shortlisted candidate opened the interview preparation email.',
+    time: 'Yesterday',
+    read: false,
+    link: '/recruiter/applicants/cand-1',
+  },
+  {
+    id: 'rn-4',
+    type: 'hiring',
+    title: 'Vihaan Reddy accepted the offer',
+    message: 'The QA Engineering Intern offer was accepted. Add the start date to your tracker.',
+    time: '2 days ago',
+    read: true,
+    link: '/recruiter/applicants',
+  },
+  {
+    id: 'rn-5',
+    type: 'system',
+    title: 'Job posting is live',
+    message: 'Your Full Stack Developer role is now visible in this demonstration workspace.',
+    time: '3 days ago',
+    read: true,
+    link: '/recruiter/jobs',
+  },
+]
+
+export const adminNotifications = [
+  {
+    id: 'an-1',
+    type: 'report',
+    title: 'High-priority listing report',
+    message: 'FastHire Solutions is reported for requesting payment from applicants.',
+    time: '18 min ago',
+    read: false,
+    link: '/admin/reports',
+  },
+  {
+    id: 'an-2',
+    type: 'verification',
+    title: 'Recruiter verification pending',
+    message: 'PixelForge submitted company registration documents for review.',
+    time: '1 hour ago',
+    read: false,
+    link: '/admin/recruiters',
+  },
+  {
+    id: 'an-3',
+    type: 'company',
+    title: 'Company verification complete',
+    message: 'GreenGrid passed domain and registration checks.',
+    time: '3 hours ago',
+    read: true,
+    link: '/admin/companies',
+  },
+  {
+    id: 'an-4',
+    type: 'system',
+    title: 'Weekly analytics snapshot ready',
+    message: 'The platform summary for the current demonstration week is available.',
+    time: 'Yesterday',
+    read: true,
+    link: '/admin/analytics',
+  },
+  {
+    id: 'an-5',
+    type: 'job',
+    title: 'Listing paused by moderator',
+    message: 'A QuickHire Connect listing was paused pending company review.',
+    time: 'Yesterday',
+    read: true,
+    link: '/admin/jobs',
+  },
+]
