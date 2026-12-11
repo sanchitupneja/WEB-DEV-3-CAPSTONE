@@ -6,7 +6,7 @@
 
 A premium, fully responsive React frontend for a modern job & internship portal. It delivers complete public, authentication, student, recruiter, and administrator experiences with realistic demo data, dashboard analytics, and polished UI flows.
 
-> This repository contains the **frontend only**. There is no Express API, MongoDB database, or real authentication. Every record is clearly-labelled mock data. See the full guide in [`client/README.md`](client/README.md).
+> The repository now includes a working **frontend** and a **backend API**. The frontend currently runs on labelled mock data for a fully interactive demo; the backend is ready to connect via the integration points in `client/src/services/api.js`. See [`client/README.md`](client/README.md) and [`server/README.md`](server/README.md).
 
 ## Quick start
 
@@ -32,13 +32,38 @@ Role dashboards are open for demonstration. The login screen is prefilled with d
 
 React 19 · Vite 8 · Tailwind CSS 3 · React Router 7 · Lucide · Recharts · Framer Motion · React Hook Form · React Hot Toast
 
+## Backend (API)
+
+```bash
+cd server
+npm install
+cp .env.example .env
+npm run dev
+```
+
+- API: `http://localhost:5000/api`
+- Health: `GET /api/health`
+- Seed demo data: `npm run seed`
+
+Full endpoint and setup guide: [`server/README.md`](server/README.md).
+
 ## Scripts
+
+Frontend (`client/`):
 
 ```bash
 npm run dev      # dev server
 npm run build    # production build
 npm run preview  # preview build
 npm run lint     # Oxlint
+```
+
+Backend (`server/`):
+
+```bash
+npm run dev      # start API with --watch
+npm start        # start API
+npm run seed     # seed demo data
 ```
 
 For routes, structure, design tokens, demo behaviour, and the backend integration checklist, read [`client/README.md`](client/README.md).
