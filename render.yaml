@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: careerbridge-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CLIENT_URL
+        value: https://web-dev-3-capstone-jade.vercel.app
+      - key: MONGODB_URI
+        sync: false

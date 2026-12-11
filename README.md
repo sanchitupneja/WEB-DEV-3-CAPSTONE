@@ -1,4 +1,4 @@
-# CareerBridge — Capstone Frontend
+# CareerBridge — MERN Capstone
 
 **Connecting Talent with Opportunity**
 
@@ -46,6 +46,13 @@ npm run dev
 - Seed demo data: `npm run seed`
 
 Full endpoint and setup guide: [`server/README.md`](server/README.md).
+
+## Deployment
+
+- **Frontend:** Vercel — https://web-dev-3-capstone-jade.vercel.app/ (already live)
+- **Backend:** Render — blueprint config in [`render.yaml`](render.yaml), step-by-step guide in [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
+
+The backend needs a MongoDB connection string (`MONGODB_URI`). Render free instances sleep after inactivity, so the first request may take 30–60 seconds.
 
 ## Scripts
 
